@@ -3,7 +3,7 @@ module github.com/zenc0ded/stdoutlogger/example
 go 1.26.0
 
 require (
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/zenc0ded/stdoutlogger v1.0.0
 	go.opentelemetry.io/contrib/bridges/otelslog v0.21.0
 	go.opentelemetry.io/otel/log v1.47.0
