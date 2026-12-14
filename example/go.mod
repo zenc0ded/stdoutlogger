@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/zenc0ded/stdoutlogger v1.0.0
-	go.opentelemetry.io/contrib/bridges/otelslog v0.21.0
+	go.opentelemetry.io/contrib/bridges/otelslog v0.21.1
 	go.opentelemetry.io/otel/log/global v1.48.0
 	go.opentelemetry.io/otel/sdk/log v1.48.0
 )
